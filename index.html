@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="ru">
+ <head>
+ <meta charset="utf-8">
+ <meta name="viewport" content="width=device-width, initial-scale=1">
+ <link rel = "stylesheet" type = "text/css" href = "mystyle.css">
+ <title>Лабораторная работа Bootstrap</title>
+ <script src="js/bootstrap.bundle.min.js"></script>
+ <link href="css/bootstrap.min.css" rel="stylesheet">
+ </head>
+<body class="container">
+ <header>
+    <nav class="navbar navbar-expand-md bg-light navbar-light">
+        <a class="navbar-brand" href="#">Китай/Азия рядом</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="menu">
+            <ul class="navbar-nav ms-auto">
+                <li class="nav-item">
+                    <a class="nav-link active" href="#">Главная</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="#">Города</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link disabled" href="#">Провинции</a>
+                </li>
+            </ul>
+        </div>
+        
+    </nav>
+ </header>
+ <!-- Галерея -->
+  <div
+    id="gallery" 
+    class="carousel slide carousel-dark" 
+    data-bs-ride="carousel">
+    <div class="carousel-inner">
+    <div class="carousel-item active">
+        <div class=" mx-auto w-50 h-25"><img src="images/1city.png" class=" w-100 img-fluid" alt=""></div>
+    </div>
+    <div class="carousel-item ">
+       <div class=" mx-auto w-50 h-25"><img src="images/2city.jpeg" class="img-fluid w-100" alt=""></div> 
+    </div>
+    <div class="carousel-item">
+        <div class=" mx-auto w-50 h-25"><img src="images/3city.jpg" class="img-fluid w-100" alt=""></div>
+    </div>
+    <div class="carousel-item">
+        <div class=" mx-auto w-50 h-25"><img src="images/4city.jpg" class="img-fluid w-100" alt=""></div>
+    </div>
+    <div class="carousel-item">
+        <div class=" mx-auto w-50 h-25"><img src="images/5city.jpg" class="img-fluid w-100" alt=""></div>
+    </div>
+    <div class="carousel-item">
+        <div class=" mx-auto w-50 h-25"><img src="images/6city.webp" class="img-fluid w-100" alt=""></div>
+    </div>
+    <button class="carousel-control-prev" type="button" data-bs-target="#gallery" data-bs-slide="prev">
+        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Предыдущий</span>
+    </button>
+    </div>
+  <button class="carousel-control-next" type="button" data-bs-target="#gallery" data-bs-slide="next">
+        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Следующий</span>
+  </button>
+  </div>
+  
+<main class="container">
+  <div class="row m-4">
+    <div class="col-md-3 col-sm-12 m-1">
+        <h3>Заметки из Китая</h3>
+        <p class="justify-content">Китай - это древняя страна с богатой историей и культурой, которые сохранились даже в самых крупных мегаполисах.</p>
+        <input  class="w-50 d-flex ms-auto"  type="button" id="btn1" value="Подробнее>>">
+   </div>
+   <div class="col-md-6 col-sm-12 d-flex flex-md-row flex-sm-column m-1 bg-info-subtle rounded-1">
+        <div class="h-100 me-md-1 ratio ratio-1x1"><img class="img-fluid w-100 h-100" src="./images/kharbin_1.jpg" alt="foto"></div>
+        <h3 class="me-md-1 m-1">Харбин</h3>
+        <div><p class="justify-content m-2">Архитектура Харбина представляет собой удивительное сочетание русских, 
+                    европейских и китайских стилей. 
+                В Харбине сохранилось множество русских зданий, в том числе 
+                православный Софийский собор с зелеными куполами, который сейчас передан краеведческому музею. </p>
+        <input  class="d-flex  btn no-border text-decoration-underline p-0" type="button" id="btn2" value="Подробнее>>"></div>
+   </div>
+  </div>
+  <div class="row m-4 justify-content-center">
+    <div class="col-md-3 col-sm-12 m-1 d-flex flex-column bg-info-subtle rounded-1 me-auto">
+        <div class="h-100"><img class="img-fluid w-100 h-100" src="./images/1city.png" alt="foto"></div>
+        <h3 class="text-center">
+            Пекин
+        </h3>
+        <p class="justify-content">
+            Пекин известен своим богатым историческим наследием, включая Запретный город, 
+            Великую Китайскую стену, Храм Неба и площадь Тяньаньмэнь. Это также крупный политический, культурный и 
+            образовательный центр, а также важный экономический узел, где находится множество штаб-квартир крупных 
+            компаний и центр инноваций.
+        </p>
+        <input  class="d-flex text-start btn no-border text-decoration-underline p-0" type="button" id="btn3" value="Подробнее>>"> 
+    </div>
+    <div class="col-md-3 col-sm-12 m-1 d-flex flex-column bg-info-subtle rounded-1">
+        <h3 class="text-center">
+            Чжанцзяцзе
+        </h3>
+        <p class="justify-content">
+            Чжанцзяцзе известен своими уникальными горными пейзажами, напоминающими планету Пандора из фильма «Аватар»,
+            что принесло парку мировую известность. Этот национальный парк, входящий в список Всемирного наследия ЮНЕСКО,
+            знаменит тысячами вертикальных скал, покрытых зеленью, глубокими ущельями, водопадами и туманными долинами.
+            Помимо природных красот, здесь можно найти карстовые пещеры, такие как Пещера Желтого Дракона, и живописный
+            ручей Золотой Кнут.  
+        </p>
+        <div class="h-100"><img class="img-fluid w-100 h-100" src="./images/3city.jpg" alt="foto"></div>
+        <input class="d-flex text-end btn no-border text-decoration-underline p-0" type="button" id="btn4" value="Подробнее>>"> 
+    </div>
+    <div class="col-md-3 col-sm-12 m-1 d-flex flex-column bg-info-subtle rounded-1 ms-auto">
+        <div class="h-100"><img class="img-fluid w-100 h-100" src="./images/2city.jpeg" alt="foto"></div>
+        <h3 class="text-center">
+            Шанхай
+        </h3>
+        <p class="justify-content">
+            Шанхай — это деловая столица Китая, а главный бренд города — смесь культур, языков и традиций.
+             Здесь буддистские пагоды соседствуют с небоскрёбами, а традиционные китайские районы с узкими 
+             улочками наделены чертами европейской архитектуры.
+             Шанхай расположен в зоне субтропиков. Это означает, что погода здесь часто бывает дождливой, 
+            а в жаркие месяцы к влажности добавляется духота.
+        </p>
+        <input class="d-flex text-start btn no-border text-decoration-underline p-0" type="button" id="btn5" value="Подробнее>>"> 
+    </div>
+  </div>
+  <div class="row m-4 justify-content-end">
+   <div class="col-md-6 col-sm-12 m-1 d-flex flex-row bg-info-subtle rounded-1 ">
+        <div><h3 class="text-center m-1">Макао</h3></div>
+        <div class="justify-content mb-1 me-2"><p class="justify-content">Одна из визитных карточек Макао — занесённые 
+                    в Список объектов Всемирного наследия ЮНЕСКО руины собора Святого Павла.
+                Сегодня Макао, как и Гонконг, является особым административным районом со своим правительством и валютой</p>
+        <input  class="d-flex ms-auto m-1 btn no-border text-decoration-underline p-0" type="button" id="btn6" value="Подробнее>>"></div>
+        <div class="h-100"><img class="img-fluid h-100 w-100 " src="./images/macao.jpeg" alt="foto"></div>
+   </div>
+   <div class="col-md-3 col-sm-12 m-1">
+        <h3>Заметки из Китая</h3>
+        <p class="justify-content">Китай – самое населенное государство мира. На его территории проживает около 1,4 млрд человек.</p>
+        <input  class="d-flex ms-auto w-50" type="button" id="btn7" value="Подробнее>>">
+   </div>
+    </div>
+</main>
+<hr>
+<footer class="container">
+        <span>Разработала Власова Валерия, студентка группы Б9123-09.03.04(3)</span>
+        <br>
+        <span class="small">
+            2025
+        </span>
+</footer>
+</body>
+</html>
